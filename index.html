@@ -25,12 +25,11 @@ main{flex:1;background:#f1ead9;padding:clamp(24px,5vw,64px);display:grid;grid-te
 h1{font:900 clamp(56px,11vw,136px)/.98 Fraunces,Georgia,serif;letter-spacing:-.02em}
 h1 em{display:block;color:#1f3fbf;font-weight:600}
 .stamp{display:inline-block;margin-top:32px;padding:10px 18px;border:2px solid #1f3fbf;outline:1px solid #1f3fbf;outline-offset:3px;color:#1f3fbf;font:700 20px/1.2 Fraunces,Georgia,serif;transform:rotate(-3deg)}
-.print{justify-self:start;background:#fffdf6;padding:14px 14px 44px;box-shadow:0 2px 6px rgba(30,26,22,.22);width:min(100%,250px)}
-.print img{display:block;width:100%;height:auto;background:#f1ead9;padding:10px}
+.puppet{display:block;width:min(100%,300px);height:auto}
 footer{border-top:1px solid #1e1a16;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 a{color:#1f3fbf;text-underline-offset:4px;padding:6px 0}
 a:focus-visible{outline:3px solid #1f3fbf;outline-offset:4px}
-@media(min-width:860px){.mid{grid-template-columns:1.1fr 1fr}.print{justify-self:center;width:min(100%,460px);padding:20px 20px 64px;transform:rotate(2deg)}}
+@media(min-width:860px){.mid{grid-template-columns:1.1fr 1fr}.puppet{justify-self:center;width:min(100%,540px)}}
 </style>
 </head>
 <body>
@@ -38,7 +37,7 @@ a:focus-visible{outline:3px solid #1f3fbf;outline-offset:4px}
 <p class="mark">orddeutsch</p>
 <div class="mid">
 <div><h1>i build <em>brands.</em></h1><p class="stamp">under construction</p></div>
-<div class="print"><img src="puppet.svg" width="513" height="394" alt="Erik's avatar: an illustrated puppet face in a yellow hard hat, with a bitcoin tattoo by the left eye and a wide smile"></div>
+<img class="puppet" src="puppet.svg" width="513" height="394" alt="Erik's avatar: an illustrated puppet face in a yellow hard hat with a pixel skull, with a bitcoin tattoo by the left eye and a wide smile">
 </div>
 <footer><a href="https://x.com/orddeutsch" rel="me">@orddeutsch on X</a><span>erik, aka orddeutsch</span></footer>
 </main>
